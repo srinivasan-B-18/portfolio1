@@ -1,5 +1,6 @@
-
+'use client';
 import { image } from '@/assets/assets'
+import { motion } from 'framer-motion';
 import Image from 'next/image'
 import React from 'react'
 import {
@@ -56,6 +57,22 @@ const steps = [
   }
 ];
 
+  const cardVariant = {
+    initial: {
+      y: 60,
+      opacity: 0,
+    },
+    visible: {
+      y: 0,
+      opacity: 1,
+    },
+  }
+
+  const cardTran = {
+    duration: 1,
+    ease: 'easeInOut'
+  }
+
 const SectionFour = () => {
   return (
     <section className="relative w-full min-h-screen px-6 md:px-20 py-24 bg-[#080B12] text-white overflow-hidden">
@@ -110,7 +127,12 @@ const SectionFour = () => {
               </div>
 
               {/* Content Card */}
-              <div
+              <motion.div
+                variants={cardVariant}
+                initial='initial'
+                whileInView='visible'
+                transition={cardTran}
+                viewport={{ once: true, amount: 0.3 }}
                 className={`ml-16 md:ml-0 w-[calc(100%-4rem)] md:w-[43%] p-7 md:p-9 rounded-xl border border-white/10 bg-white/[0.03] hover:border-lime-500/60 hover:bg-lime-500/[0.04] transition-all duration-500 group ${
                   index % 2 === 0
                     ? 'md:mr-auto md:text-right'
@@ -138,7 +160,7 @@ const SectionFour = () => {
                   {step.description}
                 </p>
 
-              </div>
+              </motion.div>
             </div>
           ))}
         </div>
