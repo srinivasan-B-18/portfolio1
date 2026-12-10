@@ -1,4 +1,4 @@
-import home_banner from "./home_banner6.jpg";
+import home_banner from "./banner_home5.jpg";
 import img1 from "./banner_img4.png";
 import shape1 from "./shape_1.svg";
 import shape2 from "./shape_2.svg";
@@ -20,6 +20,16 @@ import icon3 from "./icon3.png";
 import icon4 from "./icon4.png";
 import p1 from "./p2.png";
 import p2 from "./p1.png";
+import d1 from "./3d1.png";
+import d2 from "./3d2.png";
+import d3 from "./3d3.png";
+import d4 from "./3d4.png";
+import d5 from "./3d5.png";
+import d6 from "./3d6.png";
+import d7 from "./3d7.png";
+import d8 from "./3d8.png";
+import d9 from "./3d9.png";
+import d10 from "./3d10.png";
 
 export const image = {
     home_banner,
@@ -27,5 +37,6 @@ export const image = {
     shape1,shape2,shape3,shape4,shape5,shape6,shape7,shape8,shape9,shape10,shape11,shape12,
     shape_g1,shape_g2,
     icon1,icon2,icon3,icon4,
-    p1,p2
+    p1,p2,
+    d1,d2,d3,d4,d5,d6,d7,d8,d9,d10
 }

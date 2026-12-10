@@ -49,7 +49,7 @@ const About = () => {
           </p>
 
           <a
-            href="#contact"
+            href="mailto:krypton.websites@gmail.com"
             className="mt-9 inline-flex items-center gap-3 border border-lime-500 px-7 py-4 text-sm font-bold tracking-widest text-lime-400 transition-all duration-300 hover:bg-lime-500 hover:text-black"
           >
             LET'S WORK TOGETHER

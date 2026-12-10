@@ -6,7 +6,7 @@ import { FaArrowUpRightFromSquare } from 'react-icons/fa6'
 
 const ContactUs = () => {
   return (
-    <section className="w-full min-h-screen bg-gradient-to-bl from-olive-900 to-lime-800 px-6 md:px-20 py-24">
+    <section id='contactUs' className="w-full min-h-screen bg-gradient-to-bl from-olive-900 to-lime-800 px-6 md:px-20 py-24">
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center max-w-7xl mx-auto">
 

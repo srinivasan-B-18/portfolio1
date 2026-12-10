@@ -81,7 +81,7 @@ const Footer = () => {
               </Link>
 
               <Link
-                href="https://wa.me/91YOURNUMBER"
+                href="https://wa.me/918838694221"
                 target="_blank"
                 aria-label="WhatsApp"
                 className="w-12 h-12 rounded-full border border-white/15 flex items-center justify-center text-gray-300 hover:bg-lime-400 hover:text-black hover:border-lime-400 transition"

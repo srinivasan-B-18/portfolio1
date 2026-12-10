@@ -186,7 +186,7 @@ const Banner = () => {
             >
                 <motion.div whileHover={{ scale: 1.06 }} whileTap={{ scale: 0.96 }}>
                 <Link
-                    href="#contact"
+                    href="#contactUs"
                     className="block rounded-full border border-dashed border-white px-6 py-3 text-sm font-semibold transition-all duration-300 hover:bg-white hover:text-black sm:text-base"
                 >
                     Get In Touch ↗

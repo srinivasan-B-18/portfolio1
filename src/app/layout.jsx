@@ -2,6 +2,7 @@ import { Press_Start_2P,Manrope,Big_Shoulders_Inline,Londrina_Outline } from "ne
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CustomCursor from "@/components/CustomCursor";
 
 const pressStart = Press_Start_2P({
   weight: "400",
@@ -35,8 +36,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${pressStart.variable} ${manrope.className} ${bigShouldersInline.variable} ${londrina.variable}`}>
+      <body className={`${pressStart.variable} ${manrope.className} ${bigShouldersInline.variable} ${londrina.variable} cursor-none`}>
         <Navbar/>
+        <CustomCursor/>
         {children}
         <Footer/>
       </body>
